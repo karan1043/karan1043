@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Karan Chugh</h1>
-<h3 align="center">A passionate Software Developer from India.​"Bridging the gap between robust engineering and breathtaking design — crafting high-performance web applications with human-centric interfaces, one component and pixel at a time."</h3>
+<h3 align="center">A passionate Web Developer & Creative Designer from India.​"Bridging the gap between robust engineering and breathtaking design — crafting high-performance web applications with human-centric interfaces, one component and pixel at a time."</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=karan1043&label=Profile%20views&color=0e75b6&style=flat" alt="karan1043" /> </p>
 
